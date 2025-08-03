@@ -2,62 +2,121 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="ProVolt Engineering Services - Electrical contracting, engineering, and testing solutions for government and commercial projects.">
-  <title>ProVolt Engineering Services</title>
-  <style>
-    body { font-family: 'Segoe UI', Tahoma, sans-serif; margin: 0; padding: 0; line-height: 1.6; background: #f9fafc; color: #333; }
-    header { background: linear-gradient(90deg, #0b3d91, #00509e); color: white; padding: 40px 20px; text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
-    header h1 { margin: 0; font-size: 2.5em; }
-    header p { font-size: 1.2em; opacity: 0.9; }
-    section { padding: 30px 20px; max-width: 1000px; margin: auto; }
-    h2 { color: #0b3d91; border-bottom: 2px solid #e0e7ff; padding-bottom: 5px; margin-top: 40px; }
-    ul { margin: 0; padding: 0 0 0 20px; }
-    .contact-info { background: #e6f0ff; padding: 15px; border-radius: 8px; box-shadow: 0 1px 5px rgba(0,0,0,0.1); }
-    footer { background: #0b3d91; color: white; padding: 20px; text-align: center; font-size: 0.9em; margin-top: 40px; }
-    .logo { font-size: 1.8em; font-weight: bold; letter-spacing: 1px; }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ProVolt Engineering</title>
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
 </head>
 <body>
-  <header>
-    <div class="logo">⚡ ProVolt Engineering Services</div>
-    <p>Powering Reliable Solutions for State & Federal Projects</p>
-  </header>
 
-  <section>
-    <h2>About Us</h2>
-    <p>ProVolt Engineering Services provides expert electrical contracting, engineering, and testing solutions that meet the highest standards of quality and safety. We are registered in SAM.gov and ready to serve state, federal, and commercial clients with precision, efficiency, and reliability.</p>
-
-    <h2>Core Services</h2>
-    <ul>
-      <li>Electrical System Installation & Maintenance</li>
-      <li>Engineering Design & Technical Consulting</li>
-      <li>Electrical & Electronic Testing</li>
-      <li>Low Voltage, Automation, and Communication Systems</li>
-      <li>Industrial Equipment Supply & Support</li>
-    </ul>
-
-    <h2>NAICS & PSC Codes</h2>
-    <p><strong>NAICS:</strong> 238210, 561990, 541380, 541330, 423830<br>
-       <strong>PSC:</strong> J059, N059, R425, C130, R499, H266</p>
-
-    <h2>Certifications & Registrations</h2>
-    <ul>
-      <li>Registered in SAM.gov</li>
-      <li>Licensed California Contractor</li>
-      <li>Small Business Classification</li>
-    </ul>
-
-    <h2>Contact Us</h2>
-    <div class="contact-info">
-      <p><strong>Email:</strong> info@provoltengineering.com</p>
-      <p><strong>Phone:</strong> (XXX) XXX-XXXX</p>
-      <p><strong>Address:</strong> Los Angeles County, California</p>
+<!-- Navbar -->
+<div class="w3-top">
+  <div class="w3-bar w3-white w3-wide w3-padding w3-card nav-bar">
+    <a href="#home" class="w3-bar-item w3-button logo"><b>ProVolt</b> Engineering</a>
+    <div class="w3-right w3-hide-small">
+      <a href="#services" class="w3-bar-item w3-button">Services</a>
+      <a href="#about" class="w3-bar-item w3-button">About</a>
+      <a href="#contact" class="w3-bar-item w3-button">Contact</a>
     </div>
-  </section>
+  </div>
+</div>
 
-  <footer>
-    <p>&copy; 2025 ProVolt Engineering Services. All Rights Reserved.</p>
-  </footer>
+<!-- Header -->
+<header class="w3-display-container w3-content w3-wide header-section" id="home">
+  <img class="w3-image" src="https://images.unsplash.com/photo-1581094271901-802f17d780cf?auto=format&fit=crop&w=1500&q=80" alt="Electrical Engineering" width="1500" height="800">
+  <div class="overlay"></div>
+  <div class="w3-display-middle w3-center">
+    <h1 class="w3-xxlarge w3-text-white header-title">
+      <span><b>ProVolt</b> Engineering</span>
+    </h1>
+    <p class="w3-text-light-grey">Powering Innovation, Delivering Excellence</p>
+  </div>
+</header>
+
+<!-- Page Content -->
+<div class="w3-content w3-padding" style="max-width:1564px">
+
+  <!-- Services Section -->
+  <div class="w3-container w3-padding-32" id="services">
+    <h3 class="section-title">Our Services</h3>
+  </div>
+
+  <div class="w3-row-padding">
+    <div class="w3-col l3 m6 w3-margin-bottom">
+      <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1581093588401-22d82869a1e1?auto=format&fit=crop&w=800&q=80" alt="Electrical Contracting" style="width:100%">
+        <div class="service-label">Electrical Contracting</div>
+      </div>
+    </div>
+    <div class="w3-col l3 m6 w3-margin-bottom">
+      <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=800&q=80" alt="Solar Installation" style="width:100%">
+        <div class="service-label">Solar Installation</div>
+      </div>
+    </div>
+    <div class="w3-col l3 m6 w3-margin-bottom">
+      <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1581092795360-fd1c90bcbec2?auto=format&fit=crop&w=800&q=80" alt="Automation Systems" style="width:100%">
+        <div class="service-label">Automation Systems</div>
+      </div>
+    </div>
+    <div class="w3-col l3 m6 w3-margin-bottom">
+      <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1581093588401-22d82869a1e1?auto=format&fit=crop&w=800&q=80" alt="Fire & Safety Systems" style="width:100%">
+        <div class="service-label">Fire & Safety Systems</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- About Section -->
+  <div class="w3-container w3-padding-32" id="about">
+    <h3 class="section-title">About Us</h3>
+    <p>
+      ProVolt Engineering specializes in delivering top-tier electrical engineering and contracting solutions for commercial, industrial, and residential projects.
+      With years of experience, we are committed to providing innovative, safe, and efficient solutions tailored to our clients’ needs.
+      Our expertise spans electrical installations, solar energy systems, building automation, and more — all designed to power your success.
+    </p>
+  </div>
+
+  <!-- Founder Section -->
+  <div class="w3-row-padding w3-grayscale founder-section">
+    <div class="w3-col l3 m6 w3-margin-bottom">
+      <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?auto=format&fit=crop&w=800&q=80" alt="Founder" style="width:100%">
+      <h3>Mehmet Efecan Akpullukcu</h3>
+      <p class="w3-opacity">Founder & General Manager</p>
+      <p>Licensed Electrical Engineer with extensive experience in construction, automation, and electrical contracting. Dedicated to delivering quality and efficiency on every project.</p>
+      <p><a href="#contact" class="w3-button w3-light-grey w3-block">Contact</a></p>
+    </div>
+  </div>
+
+  <!-- Contact Section -->
+  <div class="w3-container w3-padding-32" id="contact">
+    <h3 class="section-title">Contact Us</h3>
+    <p>Let’s discuss your next project and see how ProVolt Engineering can help you.</p>
+    <form action="https://formspree.io/f/xblkabyb" method="POST">
+      <input class="w3-input w3-border" type="text" placeholder="Name" required name="name">
+      <input class="w3-input w3-section w3-border" type="email" placeholder="Email" required name="_replyto">
+      <input class="w3-input w3-section w3-border" type="text" placeholder="Subject" required name="subject">
+      <textarea class="w3-input w3-section w3-border" placeholder="Message" required name="message"></textarea>
+      <button class="w3-button w3-dark-grey w3-section" type="submit">
+        <i class="fa fa-paper-plane"></i> SEND MESSAGE
+      </button>
+    </form>
+  </div>
+
+  <!-- Map -->
+  <div class="w3-container">
+    <img src="https://images.unsplash.com/photo-1502920917128-1aa500764b7a?auto=format&fit=crop&w=1500&q=80" class="w3-image" style="width:100%" alt="Location Map">
+  </div>
+
+</div>
+
+<!-- Footer -->
+<footer class="w3-center w3-dark-grey w3-padding-16">
+  <p>© 2025 ProVolt Engineering. All Rights Reserved.</p>
+</footer>
+
 </body>
 </html>

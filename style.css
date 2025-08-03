@@ -1,0 +1,57 @@
+body {
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  .nav-bar {
+    background-color: #ffffff;
+  }
+  
+  .logo {
+    font-weight: 600;
+    color: #004080 !important;
+  }
+  
+  .header-section {
+    position: relative;
+  }
+  
+  .overlay {
+    background: rgba(0, 0, 0, 0.5);
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+  }
+  
+  .header-title {
+    font-size: 3rem;
+    font-weight: 600;
+  }
+  
+  .section-title {
+    border-bottom: 3px solid #004080;
+    display: inline-block;
+    padding-bottom: 6px;
+    font-weight: 600;
+  }
+  
+  .service-card {
+    position: relative;
+  }
+  
+  .service-label {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background: rgba(0,64,128,0.85);
+    color: #fff;
+    padding: 8px 12px;
+    font-size: 1rem;
+  }
+  
+  .founder-section img {
+    border-radius: 5px;
+  }
+  
+  footer {
+    color: white;
+  }
